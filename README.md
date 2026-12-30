@@ -11,7 +11,7 @@
 <p>
 <a href="https://lz-zu.github.io/gui-grounding/"><img src="https://img.shields.io/badge/Project-Page-2F5FE0?style=flat-square" alt="Visit the project page"/></a>
 <a href="https://lz-zu.github.io/gui-grounding/paper.html"><img src="https://img.shields.io/badge/Paper-Read_Online-B31B1B?style=flat-square" alt="Read the paper online"/></a>
-<img src="https://img.shields.io/badge/Papers_and_Resources-292-7C3AED?style=flat-square" alt="292 papers and resources"/>
+<img src="https://img.shields.io/badge/Papers_and_Resources-293-7C3AED?style=flat-square" alt="293 papers and resources"/>
 <img src="https://img.shields.io/badge/Last_Update-November_2026-0EA5E9?style=flat-square" alt="Last update November 2026"/>
 <a href="references.bib"><img src="https://img.shields.io/badge/References-BibTeX-4B8278?style=flat-square" alt="Download BibTeX"/></a>
 </p>
@@ -942,6 +942,7 @@ GUI grounding benchmarks span text and icon localization, small targets in dense
 
 ### GUI Agent Benchmarks and Environments
 
+- **`arXiv 2026`** TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters. [[paper](https://arxiv.org/abs/2612.44286)] [[code](https://huggingface.co/sungguk/TickCUA-0.2M)] [[dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards)]
 - **`arXiv 2026`** Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions? [[paper](https://arxiv.org/abs/2607.26041)]
 - **`ICLR 2025`** AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents. [[paper](https://arxiv.org/abs/2405.14573)] [[code](https://github.com/google-research/android_world)]
 - **`ICCV 2025`** GUIOdyssey: A Comprehensive Dataset for Cross-App GUI Navigation on Mobile Devices. [[paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Lu_GUIOdyssey_A_Comprehensive_Dataset_for_Cross-App_GUI_Navigation_on_Mobile_ICCV_2025_paper.pdf)]
